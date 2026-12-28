@@ -1,0 +1,12 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "urda-anvil",
+  "description": "A collection of plugins for AI coding agents from Urda Anvil.",
+  "owner": {
+    "name": "Urda Anvil",
+    "email": "noreply@anvil.urda.com",
+    "url": "https://anvil.urda.com"
+  },
+  "plugins": [
+  ]
+}

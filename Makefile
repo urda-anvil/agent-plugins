@@ -22,3 +22,7 @@ help: # Show this help screen
 	@grep -E '^[a-zA-Z_-]+:.*# .*$$' ${MAKEFILE_LIST} |\
 	sort -k1,1 |\
 	awk 'BEGIN {FS = ":.*?# "}; {printf "\033[1m%-30s\033[0m %s\n", $$1, $$2}'
+
+.PHONY: validate
+validate: # Validate the marketplace manifest
+	claude plugin validate .claude-plugin/marketplace.json

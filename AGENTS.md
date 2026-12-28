@@ -16,6 +16,7 @@ Plugins can support one or more agent harnesses.
 
 - Keep each plugin in its own directory under `plugins/`.
 - Use the Makefile for common development commands.
+- Run `make validate` after changing the marketplace manifest.
 - Keep plugins independent of personal configuration.
 - Do not include personal paths, credentials, or private resources.
 

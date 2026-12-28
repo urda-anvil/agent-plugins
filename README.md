@@ -22,6 +22,14 @@ See each plugin's README for compatibility and installation instructions.
 
 No plugins are available yet.
 
+## Development
+
+Marketplace validation requires the [Claude Code CLI](https://code.claude.com/docs/en/overview).
+
+```bash
+make validate
+```
+
 ## License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
