@@ -1,0 +1,10 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "additionalDirectories": [
+    ]
+  },
+  "skillOverrides": {
+    "plugin-authoring": "on"
+  }
+}
