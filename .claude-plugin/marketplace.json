@@ -8,5 +8,12 @@
     "url": "https://anvil.urda.com"
   },
   "plugins": [
+    {
+      "name": "anvil",
+      "source": "./plugins/anvil",
+      "category": "productivity",
+      "strict": true,
+      "defaultEnabled": true
+    }
   ]
 }
