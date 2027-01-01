@@ -38,6 +38,14 @@ command in a Junie session.
 /extensions install anvil
 ```
 
+### Copilot
+
+Register the [marketplace](../../README.md#copilot) first.
+
+```bash
+copilot plugin install anvil@urda-anvil
+```
+
 ## Available Skills
 
 | Skill                                                            | Description                                      |
@@ -56,6 +64,7 @@ Stage your changes in Git, then invoke the skill.
 | Codex       | `$anvil:suggest-commit-message` |
 | Antigravity | `/anvil:suggest-commit-message` |
 | Junie       | `/suggest-commit-message`       |
+| Copilot     | `/anvil:suggest-commit-message` |
 
 Junie does not complete skill names in the `/` menu. Type the full name.
 
