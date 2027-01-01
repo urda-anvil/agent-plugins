@@ -29,6 +29,15 @@ Install the plugin directly from GitHub.
 agy plugin install https://github.com/urda-anvil/agent-plugins/tree/master/plugins/anvil
 ```
 
+### Junie
+
+Register the [marketplace](../../README.md#junie) first. Then run this
+command in a Junie session.
+
+```text
+/extensions install anvil
+```
+
 ## Available Skills
 
 | Skill                                                            | Description                                      |
@@ -46,6 +55,9 @@ Stage your changes in Git, then invoke the skill.
 | Claude Code | `/anvil:suggest-commit-message` |
 | Codex       | `$anvil:suggest-commit-message` |
 | Antigravity | `/anvil:suggest-commit-message` |
+| Junie       | `/suggest-commit-message`       |
+
+Junie does not complete skill names in the `/` menu. Type the full name.
 
 The skill suggests a commit message with a subject and body that
 follow your project's conventions. It never stages, commits, or
