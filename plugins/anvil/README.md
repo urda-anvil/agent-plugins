@@ -45,7 +45,7 @@ Stage your changes in Git, then invoke the skill.
 | ----------- | ------------------------------- |
 | Claude Code | `/anvil:suggest-commit-message` |
 | Codex       | `$anvil:suggest-commit-message` |
-| Antigravity | `/suggest-commit-message`       |
+| Antigravity | `/anvil:suggest-commit-message` |
 
 The skill suggests a commit message with a subject and body that
 follow your project's conventions. It never stages, commits, or
