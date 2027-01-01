@@ -30,7 +30,9 @@ See each plugin's README for compatibility and installation instructions.
 
 ## Available Plugins
 
-No plugins are available yet.
+| Plugin                           | Description                              |
+| -------------------------------- | ---------------------------------------- |
+| [anvil](plugins/anvil/README.md) | Practical skills for everyday workflows. |
 
 ## Installation
 
