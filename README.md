@@ -32,6 +32,35 @@ See each plugin's README for compatibility and installation instructions.
 
 No plugins are available yet.
 
+## Installation
+
+### Claude Code
+
+Register the Urda Anvil marketplace.
+
+```bash
+claude plugin marketplace add urda-anvil/agent-plugins
+```
+
+Follow the installation instructions in each plugin's README.
+
+### Codex
+
+Register the Urda Anvil marketplace.
+
+```bash
+codex plugin marketplace add urda-anvil/agent-plugins
+```
+
+Follow the installation instructions in each plugin's README.
+
+### Antigravity
+
+Install each plugin directly from its GitHub directory. You can skip
+marketplace registration.
+
+Follow the installation instructions in each plugin's README.
+
 ## Development
 
 Validation requires the [Claude Code CLI](https://code.claude.com/docs/en/overview)
