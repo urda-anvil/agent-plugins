@@ -67,8 +67,8 @@ Follow the installation instructions in each plugin's README.
 
 ### Antigravity
 
-Install each plugin directly from its GitHub directory. You can skip
-marketplace registration.
+Install each plugin directly from its GitHub directory. Antigravity has
+no command to add a marketplace.
 
 Follow the installation instructions in each plugin's README.
 
