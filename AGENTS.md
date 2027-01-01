@@ -7,7 +7,7 @@ Plugins can support one or more agent harnesses.
 
 ## Standards
 
-- Target Agent Plugins 1.1.0 for portable plugins.
+- Target Agent Plugins 1.0.0 for portable plugins.
 - Use native plugin formats for harness-specific features.
 - Follow the Agent Skills specification for portable skills.
 - Share plugin content across harnesses whenever possible.

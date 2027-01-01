@@ -1,7 +1,6 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "anvil",
-  "displayName": "Urda Anvil Skills",
   "version": "0.1.0",
   "description": "Practical skills for everyday workflows from Urda Anvil.",
   "author": {

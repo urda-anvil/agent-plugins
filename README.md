@@ -13,7 +13,7 @@
 A collection of plugins for AI coding agents by Urda from
 [Urda Anvil](https://anvil.urda.com).
 
-This project targets the [Agent Plugins 1.1.0](https://agent-plugins.org/specification) open standard.
+This project targets the [Agent Plugins 1.0.0](https://github.com/agentplugins/agent-plugins-spec/blob/main/spec/1.0.0.md) open standard.
 
 ## Target Harnesses
 
