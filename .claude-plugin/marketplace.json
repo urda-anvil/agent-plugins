@@ -10,6 +10,7 @@
   "plugins": [
     {
       "name": "anvil",
+      "description": "Practical skills for everyday workflows from Urda Anvil.",
       "source": "./plugins/anvil",
       "category": "productivity",
       "strict": true,
