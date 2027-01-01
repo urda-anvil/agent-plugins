@@ -1,0 +1,44 @@
+name: Validation
+
+
+# The scheduled run finds a failure that a new release of a validator CLI
+# causes, because each run installs the latest version of both tools.
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+    branches:
+      - master
+  schedule:
+    - cron: "23 14 * * 1"
+  workflow_dispatch:
+
+
+permissions:
+  contents: read
+
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout 📥
+        uses: actions/checkout@v7
+        with:
+          lfs: false
+          persist-credentials: false
+
+      - name: Install Claude Code 🤖
+        run: curl -fsSL https://claude.ai/install.sh | bash
+
+      - name: Install Antigravity 🤖
+        run: curl -fsSL https://antigravity.google/cli/install.sh | bash
+
+      - name: Add the tools to PATH 🛤️
+        run: echo "${HOME}/.local/bin" >> "${GITHUB_PATH}"
+
+      - name: Validate ✅
+        run: make validate

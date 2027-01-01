@@ -24,7 +24,8 @@ No plugins are available yet.
 
 ## Development
 
-Marketplace validation requires the [Claude Code CLI](https://code.claude.com/docs/en/overview).
+Validation requires the [Claude Code CLI](https://code.claude.com/docs/en/overview)
+and the [Antigravity CLI](https://antigravity.google/docs/cli/).
 
 ```bash
 make validate

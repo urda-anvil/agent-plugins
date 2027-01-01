@@ -12,6 +12,8 @@ SHELL := /bin/bash
 # Project-Specific Configuration
 #-----------------------------------------------------------
 
+HR := --------------------------------------------------------------------------------
+
 ########################################################################################################################
 # Commands
 ########################################################################################################################
@@ -24,5 +26,9 @@ help: # Show this help screen
 	awk 'BEGIN {FS = ":.*?# "}; {printf "\033[1m%-30s\033[0m %s\n", $$1, $$2}'
 
 .PHONY: validate
-validate: # Validate the marketplace manifest
-	claude plugin validate .claude-plugin/marketplace.json
+validate: # Validate the marketplace and plugin manifests
+	claude plugin validate .claude-plugin/marketplace.json --strict
+	@printf '\n%s\n\n' "${HR}"
+	claude plugin validate plugins/anvil --strict
+	@printf '\n%s\n\n' "${HR}"
+	agy plugin validate plugins/anvil --strict
